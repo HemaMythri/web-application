@@ -1,0 +1,107 @@
+/* Background image for right frame */
+.content {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    margin: 40px;
+    border-radius: 10px;
+}
+/* Right frame background only */
+.content-wrapper {
+    background-image: url("fitness_bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Text box */
+.content {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    width: 70%; B
+    border-radius: 10px;
+}
+
+/* Text */
+.content h2 {
+    color: darkgreen;
+}
+
+.content p {
+    font-size: 18px;
+}
+/* Top frame background */
+.top-frame {
+    background: linear-gradient(to right, #e8f5e9, #ffffff);
+    padding: 10px;
+}
+
+/* Header title */
+.top-frame h2 {
+    color: #1b5e20;
+    letter-spacing: 1px;
+}
+
+/* Navigation bar */
+.nav a {
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.nav a:hover {
+    background-color: #c8e6c9;
+}
+/* Left frame background */
+.left-frame {
+    background-color: #f1f8e9;
+    min-height: 100vh;
+    padding: 10px;
+    border-right: 2px solid #c8e6c9;
+}
+
+/* Left title */
+.left-frame h3 {
+    color: #33691e;
+}
+
+/* Category links */
+.left-frame li a {
+    display: block;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.left-frame li a:hover {
+    background-color: #dcedc8;
+}
+
+/* -------- HOME PAGE RIGHT FRAME -------- */
+.home-bg {
+    background-image: url("fitness_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 60px;
+}
+
+/* Content box */
+.home-box {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 25px 30px;
+    width: 65%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Text styling */
+.home-box h2 {
+    color: darkgreen;
+    margin-bottom: 15px;
+}
+
+.home-box p {
+    font-size: 17px;
+    line-height: 1.6;
+}

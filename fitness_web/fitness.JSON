@@ -1,0 +1,40 @@
+{
+  "programs":[
+    {
+      "id":"F001",
+      "name":"Gym Training",
+      "category":"Workout",
+      "duration":"1 Hour",
+      "trainer":"Certified Trainer",
+      "fee":1500
+    },
+
+    {
+      "id":"F002",
+      "name":"Yoga Session",
+      "category":"Flexibility",
+      "duration":"45 Minutes",
+      "trainer":"Yoga Instructor",
+      "fee":1200
+    },
+
+    {
+      "id":"F003",
+      "name":"Nutrition Counseling",
+      "category":"Diet",
+      "duration":"30 Minutes",
+      "trainer":"Nutrition Expert",
+      "fee":1000
+    },
+
+    {
+      "id":"F004",
+      "name":"Meditation Class",
+      "category":"Mental Health",
+      "duration":"40 Minutes",
+      "trainer":"Meditation Coach",
+      "fee":900
+    }
+
+  ]
+}

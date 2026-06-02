@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Fitness Programs</title>
+</head>
+
+<body>
+
+<h2>Health & Fitness Center Programs</h2>
+
+<div id="myData"></div>
+
+<script type="text/javascript">
+
+let fetchRes = fetch("fitness.json");
+
+fetchRes.then(function(response){
+return response.json();
+})
+
+.then(function(data){
+appendData(data.programs);
+})
+
+.catch(function(err){
+console.log("error: " + err);
+});
+
+function appendData(data){
+
+var mainContainer = document.getElementById("myData");
+
+for(var i=0;i<data.length;i++){
+
+var div = document.createElement("div");
+
+div.innerHTML =
+"Program: " + data[i].name +
+"<br>Category: " + data[i].category +
+"<br>Duration: " + data[i].duration +
+"<br>Trainer: " + data[i].trainer +
+"<br>Fee: ₹" + data[i].fee +
+"<hr>";
+
+mainContainer.appendChild(div);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

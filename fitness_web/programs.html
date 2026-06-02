@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Programs</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            background-color: white;
+            margin-top: 15px;
+        }
+
+        th {
+            background-color: #1b5e20;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e8f5e9;
+        }
+
+        tr:hover {
+            background-color: #c8e6c9;
+        }
+    </style>
+
+    <script>
+    function loadXML() {
+        var xhr = new XMLHttpRequest();
+        xhr.open("GET", "fitness.xml", true);
+
+        xhr.onreadystatechange = function() {
+            if (xhr.readyState == 4 && xhr.status == 200) {
+
+                var xml = xhr.responseXML;
+                var items = xml.getElementsByTagName("Item");
+
+                var table = "<h2>Fitness Programs Offered</h2>";
+                table += "<table border='1'>";
+                table += "<tr><th>ID</th><th>Name</th><th>Category</th><th>Duration</th><th>Trainer</th><th>Fee</th></tr>";
+
+                for (var i = 0; i < items.length; i++) {
+                    table += "<tr>";
+                    table += "<td>" + items[i].getElementsByTagName("ItemID")[0].childNodes[0].nodeValue + "</td>";
+                    table += "<td>" + items[i].getElementsByTagName("Name")[0].childNodes[0].nodeValue + "</td>";
+                    table += "<td>" + items[i].getElementsByTagName("Category")[0].childNodes[0].nodeValue + "</td>";
+                    table += "<td>" + items[i].getElementsByTagName("Duration")[0].childNodes[0].nodeValue + "</td>";
+                    table += "<td>" + items[i].getElementsByTagName("Trainer")[0].childNodes[0].nodeValue + "</td>";
+                    table += "<td>₹" + items[i].getElementsByTagName("Fee")[0].childNodes[0].nodeValue + "</td>";
+                    table += "</tr>";
+                }
+
+                table += "</table>";
+                document.getElementById("xmlData").innerHTML = table;
+            }
+        };
+        xhr.send();
+    }
+    </script>
+</head>
+
+<body onload="loadXML()">
+
+<div id="xmlData"></div>
+
+</body>
+</html>

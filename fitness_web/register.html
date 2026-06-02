@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+form {
+    background-color: #f1f8e9;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+
+    margin: 20px auto;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #2e7d32;
+}
+</style>
+
+    <script>
+    function validateForm() {
+
+        var name = document.getElementById("name").value;
+        var password = document.getElementById("password").value;
+        var email = document.getElementById("email").value;
+        var phone = document.getElementById("phone").value;
+
+        var nameExp  = /^[A-Za-z ]{6,}$/;
+        var emailExp = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        var phoneExp = /^[0-9]{10}$/;
+
+        if (!nameExp.test(name)) {
+            alert("Name must contain only letters and minimum 6 characters");
+            return false;
+        }
+
+        if (password.length < 6) {
+            alert("Password must contain at least 6 characters");
+            return false;
+        }
+
+        if (!emailExp.test(email)) {
+            alert("Enter valid email (example@gmail.com)");
+            return false;
+        }
+
+        if (!phoneExp.test(phone)) {
+            alert("Phone number must contain exactly 10 digits");
+            return false;
+        }
+
+        alert("Registration Successful!");
+        return true;
+    }
+    </script>
+</head>
+
+<body>
+
+<h2>Member Registration</h2>
+
+<form onsubmit="return validateForm()">
+
+    Name:
+    <input type="text" id="name">
+
+    Email:
+    <input type="email" id="email">
+
+    Phone Number:
+    <input type="text" id="phone">
+
+    Password:
+    <input type="password" id="password">
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

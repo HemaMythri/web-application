@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Health & Fitness Center – JavaScript Features</title>
+
+<script src="dragNdrop.js"></script>
+
+<script>
+/* ================= (c) CURSOR POSITION ================= */
+function showCursor(e) {
+    document.getElementById("cx").value = e.clientX;
+    document.getElementById("cy").value = e.clientY;
+}
+
+/* ================= (b) MOVE IMAGE BY USER POSITION ================= */
+function moveImage() {
+    var x = document.getElementById("imgX").value;
+    var y = document.getElementById("imgY").value;
+
+    var img = document.getElementById("fitimg");
+    img.style.left = x + "px";
+    img.style.top = y + "px";
+}
+</script>
+
+<style>
+section {
+    border: 2px solid gray;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f5fff5;
+    position: relative;
+}
+</style>
+</head>
+
+<body onclick="showCursor(event)">
+
+<h2>Health & Fitness Center – JavaScript Features</h2>
+
+<!-- ================================================= -->
+<!-- (a) CSS POSITION PROPERTY -->
+<section>
+<h3>(a) CSS Position Property</h3>
+
+<p>
+<span style="position:absolute; color:red;">ABSOLUTE – Strength Training</span><br><br>
+<span style="position:relative; left:50px; color:blue;">RELATIVE – Yoga Practice</span><br>
+<span style="color:green;">STATIC – Nutrition Guidance</span>
+</p>
+<br><br>
+</section>
+
+<!-- ================================================= -->
+<!-- (b) MOVE IMAGE (USER INPUT) -->
+<section>
+<h3>(b) Move Image</h3>
+
+Enter position to move the image:<br><br>
+
+X:
+<input type="text" id="imgX" size="4">
+Y:
+<input type="text" id="imgY" size="4">
+
+<br><br>
+<input type="button" value="Move Image" onclick="moveImage()">
+
+<br><br><br>
+
+<img id="fitimg"
+     src="fitness.jpg"
+     width="90"
+     style="position:absolute; top:300px; left:50px;">
+</section>
+
+<!-- ================================================= -->
+<!-- (c) CURSOR POSITION -->
+<section>
+<h3>(c) Cursor Position</h3>
+
+Click anywhere on the page<br><br>
+
+X Coordinate:
+<input type="text" id="cx" size="4">
+
+Y Coordinate:
+<input type="text" id="cy" size="4">
+</section>
+
+<!-- ================================================= -->
+<!-- (d) DRAG AND DROP (SYLLABUS STYLE) -->
+<section>
+<h3>(d) Drag and Drop – Fitness Activities</h3>
+
+<p>Drag the items below:</p>
+
+<span style="position:absolute; top:700px; left:50px;
+background-color:lightgreen; padding:6px; cursor:move;"
+onmousedown="grabber(event)">Gym</span>
+
+<span style="position:absolute; top:700px; left:120px;
+background-color:lightblue; padding:6px; cursor:move;"
+onmousedown="grabber(event)">Yoga</span>
+
+<span style="position:absolute; top:700px; left:200px;
+background-color:lightpink; padding:6px; cursor:move;"
+onmousedown="grabber(event)">Diet</span>
+
+<br><br><br><br>
+</section>
+
+</body>
+</html>

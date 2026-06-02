@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+form {
+    background-color: #f1f8e9;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+
+    /* CENTER */
+    margin: 20px auto;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #2e7d32;
+}
+</style>
+
+    <script>
+    function validateLogin() {
+        var name = document.getElementById("name").value;
+        var password = document.getElementById("password").value;
+
+        if (name == "") {
+            alert("Username cannot be empty");
+            return false;
+        }
+
+        if (password == "") {
+            alert("Password cannot be empty");
+            return false;
+        }
+
+        alert("Login Successful!");
+        return true;
+    }
+    </script>
+</head>
+
+<body>
+
+<h2>Member Login</h2>
+
+<form onsubmit="return validateLogin()">
+
+    Username:
+    <input type="text" id="name">
+
+    Password:
+    <input type="password" id="password">
+
+    <input type="submit" value="Login">
+
+</form>
+
+</body>
+</html>

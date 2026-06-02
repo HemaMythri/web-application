@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fitness.xsl"?>
+
+<HealthFitnessCenter
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="fitness.xsd">
+
+    <Item>
+        <ItemID>F001</ItemID>
+        <Name>Gym Training</Name>
+        <Category>Workout</Category>
+        <Duration>1 Hour</Duration>
+        <Trainer>Certified Trainer</Trainer>
+        <Fee>1500</Fee>
+    </Item>
+
+    <Item>
+        <ItemID>F002</ItemID>
+        <Name>Yoga Session</Name>
+        <Category>Flexibility</Category>
+        <Duration>45 Minutes</Duration>
+        <Trainer>Yoga Instructor</Trainer>
+        <Fee>1200</Fee>
+    </Item>
+
+    <Item>
+        <ItemID>F003</ItemID>
+        <Name>Nutrition Counseling</Name>
+        <Category>Diet</Category>
+        <Duration>30 Minutes</Duration>
+        <Trainer>Nutrition Expert</Trainer>
+        <Fee>1000</Fee>
+    </Item>
+
+    <Item>
+        <ItemID>F004</ItemID>
+        <Name>Meditation Class</Name>
+        <Category>Mental Health</Category>
+        <Duration>40 Minutes</Duration>
+        <Trainer>Meditation Coach</Trainer>
+        <Fee>900</Fee>
+    </Item>
+
+</HealthFitnessCenter>
